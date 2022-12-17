@@ -46,13 +46,6 @@ I'm a **Data Engineer at [Netcompany](https://www.netcompany.com/)** with 4 year
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=argyroparaskeva&show_icons=true&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=argyroparaskeva&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
-
 ### 📫 Let's connect
 
 Interested in data engineering, cloud migrations, or ETL at scale? Feel free to [email me](mailto:argyroparaskeva17@gmail.com).
